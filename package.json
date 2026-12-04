@@ -13,5 +13,5 @@
     "recharts": "^2.13.3",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
-  "devDependencies": { "@vitejs/plugin-react": "^4.3.3", "vite": "^5.4.10" }
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.3", "vite": "^6.0.0" }
 }
